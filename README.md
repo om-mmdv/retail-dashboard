@@ -1,6 +1,6 @@
 # Retail Sales Dashboard
 
-**Live demo:** add your Streamlit link here
+**Live demo:**  https://retail-dashboard-e2gayfgwfjsmrer4a22gks.streamlit.app/
 
 Interactive sales dashboard built with Streamlit and Plotly: KPI cards with period-over-period comparison, filters, charts and a transparent 7-day forecast.
 
